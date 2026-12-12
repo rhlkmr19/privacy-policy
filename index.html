@@ -87,7 +87,7 @@
     <p class="meta">
         <strong>App:</strong> White Board &nbsp;|&nbsp;
         <strong>Effective date:</strong> 7 June 2026 &nbsp;|&nbsp;
-        <strong>Last updated:</strong> 21 November 2026
+        <strong>Last updated:</strong> 12 December 2026
     </p>
 
     <div class="card">
@@ -125,7 +125,7 @@
         <p>
             Most of White Board works only on your device. Information leaves your device only
             for the optional online features described below: Google sign-in (OCR Scanner,
-            Screen Recorder Pro, Live Class subscription), the OCR Scanner, Web Image Search,
+            Screen Recorder Pro, Science Stickers Pro, Live Class subscription), the OCR Scanner, Web Image Search,
             in-app purchases, Live Class, and the third-party SDKs listed in Section 4
             (for example, advertisements). We never sell your information.
         </p>
@@ -225,6 +225,9 @@
                 purchase) and its purchase token</li>
             <li>Whether the user has bought Remove Ads (a one-time in-app purchase) and its
                 purchase token</li>
+            <li>Whether the user has bought Science Stickers Pro (a one-time in-app purchase) and
+                its purchase token, and how many times the Pro sticker pack was downloaded today
+                (this daily count is deleted automatically after 2 days)</li>
             <li>Purchase token (for verifying premium purchases with Google Play)</li>
             <li>Timestamp of the first and last scan</li>
             <li>For a Live Class subscription: the purchase token, its state (active,
@@ -546,7 +549,7 @@
             The App offers optional purchases, all processed entirely by
             <strong>Google Play Billing</strong>: the one-time purchases "OCR Premium Unlock"
             (OCR scans, subject to fair-use limits of 50 scans per day and 500 scans per rolling
-            30 days), "Screen Recorder Pro" and "Remove Ads", and the
+            30 days), "Screen Recorder Pro", "Science Stickers Pro" and "Remove Ads", and the
             <strong>Live Class subscription</strong> for teachers (monthly or yearly, renewed
             automatically by Google Play until you cancel it in Google Play).
         </p>
@@ -746,7 +749,7 @@
         </ul>
         <p><strong>What is deleted:</strong> your sign-in (the Firebase account with your email
             address and name), your OCR scan record (except the used free-scan count below),
-            OCR Premium and Screen Recorder Pro unlocks,
+            OCR Premium, Screen Recorder Pro and Science Stickers Pro unlocks,
             your Live Class subscription record and its daily usage counters.</p>
         <p><strong>What is kept, and why:</strong></p>
         <ul>
@@ -772,7 +775,7 @@
                 To have them deleted earlier, email us the class code and the date of the class; we keep
                 them only if a report or a legal request about that class is open.</li>
             <li>Google Play keeps its own purchase records; the Remove Ads purchase comes back with
-                "Restore purchases". OCR Premium, Screen Recorder Pro and the Live Class subscription
+                "Restore purchases". OCR Premium, Screen Recorder Pro, Science Stickers Pro and the Live Class subscription
                 cannot be moved to a new sign-in after the account is deleted.</li>
             <li>Deleting the account does <strong>not</strong> cancel a Live Class subscription:
                 cancel it in Google Play (Payments and subscriptions) first.</li>
@@ -895,7 +898,7 @@
     <p class="meta">
         <strong>App:</strong> White Board &nbsp;|&nbsp;
         <strong>Effective date:</strong> 7 July 2026 &nbsp;|&nbsp;
-        <strong>Last updated:</strong> 21 November 2026
+        <strong>Last updated:</strong> 12 December 2026
     </p>
 
     <div class="card">
@@ -925,7 +928,7 @@
     <h2>2. User Accounts &amp; Authentication</h2>
     <div class="card">
         <ul>
-            <li>Certain features (the OCR Scanner, Screen Recorder Pro, starting a Live Class)
+            <li>Certain features (the OCR Scanner, Screen Recorder Pro, Science Stickers Pro, starting a Live Class)
                 require you to sign in with your Google account via Firebase Authentication.</li>
             <li>You are responsible for maintaining the security of your Google account.</li>
             <li>Our server uses only an opaque user identifier (UID); Firebase Authentication
@@ -941,13 +944,13 @@
         <ul>
             <li>The App offers optional one-time in-app purchases: "OCR Premium Unlock"
                 (OCR scans, subject to fair-use limits of 50 scans per day and 500 scans per
-                rolling 30 days), "Screen Recorder Pro" and "Remove Ads".</li>
+                rolling 30 days), "Screen Recorder Pro", "Science Stickers Pro" and "Remove Ads".</li>
             <li>All purchases are processed by <strong>Google Play Billing</strong>.
                 We do not collect or store any payment information.</li>
             <li>The one-time purchases are <strong>non-recurring</strong> payments with no hidden
                 charges. The only recurring purchase is the optional Live Class subscription
                 (Section 4A).</li>
-            <li>OCR Premium and Screen Recorder Pro are tied to the Google account you were signed
+            <li>OCR Premium, Screen Recorder Pro and Science Stickers Pro are tied to the Google account you were signed
                 in with and can be restored on the same account. If you delete that account, they
                 cannot be moved to a new sign-in.</li>
             <li>Refunds are handled in accordance with Google Play's refund policies.
@@ -1281,9 +1284,9 @@
     <div class="card">
         <p>
             The core whiteboard features (drawing, shapes, text, eraser, boards, export,
-            camera, stickers, web image search, etc.) are completely
-            <strong>free</strong> and do not require any purchase. The in-app purchase
-            only applies to the OCR Scanner feature beyond the free 5-scan limit.
+            camera, stickers (except the optional Science Stickers Pro pack), web image search,
+            etc.) are completely <strong>free</strong> and do not require any purchase. The
+            OCR purchase only applies to the OCR Scanner feature beyond the free 5-scan limit.
         </p>
     </div>
 
